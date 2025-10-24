@@ -1,0 +1,22 @@
+.caja{
+  width: 180px;
+  height: 180px;
+  color: #FFF;
+  text-align: center;
+  line-height: 180px;
+  margin: 15px;
+  float: left;
+  font-size: 18px;
+  font-family: Arial;
+}
+
+.caja2{
+    background: #cfcfcf;
+    color: #333;
+  -webkit-transition: 1s linear;
+  transition: 1s linear;
+}
+.caja2:hover{
+  -webkit-transform: rotate(360deg);
+  transform: rotate(360deg);
+}
